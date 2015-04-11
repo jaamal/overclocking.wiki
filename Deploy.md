@@ -24,5 +24,16 @@ Suppose you checkout the sources to /tmp/overclocking.
 
 ## Deploy output
 
-You can find the output at /tmp/overclocking/sources/Deploy/assemblies/ov. It contains dozens of jars, but the two are main: 
+You can find the output at /tmp/overclocking/sources/Deploy/assemblies/ov. It contains dozens of jars, but there are two components: 
+1. CompressionsService.jar
+2. StatisticsService.jar
+
+## StartUp
+
+1. Dowload and unzip Cassandra to /tmp/cassandra
+2. cd /tmp/cassandra/bin
+3. Run Cassandra node: sudo sh cassandra
+4. Run compression service
+
+
  
