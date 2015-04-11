@@ -1,5 +1,12 @@
 # Deploy
 
+## Background
+
+The architecture of the project designed in terms of service oriented architecture (SOA). It contains the following components:
+* *Cassandra cluster* [http://cassandra.apache.org/](Cassandra) (version > 1.2.11) to store input data (like huge DNA's), produced compressed representations (like SLP's) and any statistics.
+* *Compression service* is a worker that calculates compressed representations and hosted at isolated environment (to guarantee that statistics is clear).
+* *Statistics service* is a metrics aggregation service.
+
 Suppose you checkout the sources to /tmp/overclocking.
 
 ## Deploy with Eclipse
@@ -15,5 +22,7 @@ Suppose you checkout the sources to /tmp/overclocking.
 1. cd /tmp/overclocking
 2. ant -buildfile Deploy/overclocking.xml -Dbasedir=/tmp/overclocking/sources
 
+## Deploy output
 
+You can find the output at /tmp/overclocking/sources/Deploy/assemblies/ov. It contains dozens of jars, but the two are main: 
  
