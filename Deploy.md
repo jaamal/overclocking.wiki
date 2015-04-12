@@ -36,7 +36,8 @@ You can find the output at /tmp/overclocking/sources/Deploy/assemblies/ov. It co
 3. Run Cassandra node: sudo sh cassandra
 4. Configure compression service. Add folder conf and copy to it file application.settings. To run standalone service you shoul change setting *server.run_profile* from dev to battle. (Examples of application settings you can find at CompressionService/conf folder.)
 5. Run compression service: java -jar CompressionService.jar
-6. Check that service is alive: http://localhost:8080/ and get info about service api.
+6. Check that service is alive: http://localhost:8080/ and get info about the service api.
+7. Statistics service is optional.
 
 
  
