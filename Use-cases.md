@@ -1,3 +1,5 @@
+## Text files use cases
+
 ### To upload a custom text file that can be used as input to compression or search algorithms
 
 You can upload a file at the compression service using the follwing api method: 
@@ -37,3 +39,18 @@ Defaults: http://localhost:8080/files/info/ is equivalent to http://localhost:80
 ### To download a file content
 
 You can simply run `http://localhost:8080/files/info/%file_id%` and donwload the file content that was uploaded with %file_id%.
+
+***
+
+## Algorithms running use cases
+
+### To run compression algrorithm on a text file that already exists
+
+1. Run `http://localhost:8080/task/run/?SourceId=%sourceId%&AlgorithmType=%algorithmType%`, where
+
+    * **SourceId** is an id of a text file that can be found at the files list `http://localhost:8080/files/info/`
+    * **AlgorithmType** is a type of an algorithm that you would like to run. The list of supported algorithms available [here](https://github.com/jaamal/overclocking/wiki/Supported-algorithms)
+
+2. And get response with the task information. For example, `{"requestId":"08317c88-54e4-40c7-a095-3fb01b9fd304","state":"InProgress","message":""}`.
+
+3. You can checkout the short tasks state by the link `http://localhost:8080/task/state/` and the full task state by the link `http://localhost:8080/task/state/?requestId=08317c88-54e4-40c7-a095-3fb01b9fd304`
