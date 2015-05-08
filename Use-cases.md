@@ -1,3 +1,7 @@
+## Start Up
+
+First time to configure cassandra claster run **http://localhost:8080/system/setup/**.
+
 ## Text files use cases
 
 ### To upload a custom text file that can be used as input to compression or search algorithms
